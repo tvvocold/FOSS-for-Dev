@@ -41,6 +41,7 @@ Feel free to send a PR :)
  * [Coding WebIDE](https://github.com/Coding/WebIDE) - The Coding WebIDE Community Edition project
  * [CodeBox](https://github.com/CodeboxIDE/codebox) - Open source cloud & desktop IDE
  * [Brackets](https://github.com/adobe/brackets) -  A modern and open-source code editor for HTML, CSS and JavaScript.
+ * [Textida](https://github.com/nks-hub/textida) - Text editor for Windows, macOS and Linux that opens logs larger than RAM and shows JSON, XML and YAML as a tree.
 
 ## File Management
  * [Bat](https://github.com/sharkdp/bat) - The fancy `cat` with syntax highlighting and effortless fuzzy searching to save development time.
