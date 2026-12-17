@@ -10,6 +10,8 @@ Feel free to send a PR :)
 
 [awesome](https://github.com/sindresorhus/awesome) - A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev
 
+[awesome-dev-tools](https://github.com/open-lists/awesome-dev-tools) - A list of command line, Git, API, database and container tools for developers, open source and proprietary
+
 
 # Contents
    * [Source Code Repos](#source-code-repos)
