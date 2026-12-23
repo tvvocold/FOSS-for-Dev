@@ -72,6 +72,7 @@ Feel free to send a PR :)
  * [cucumber](https://github.com/cucumber/cucumber) - Simple, human collaboration 
  * [drone.io](https://drone.io) - Open Source CI platform
  * [Gitlab CI](https://docs.gitlab.com/ee/ci/) - Gitlab Ci
+ * [Maestro Redirect Timing](https://maestrogtm.com/redirect-timing/#jmeter) - Run local JMeter tests in CI to catch redirects that drop or change campaign parameters.
  
 ## Feature management
  * [Unleash](https://github.com/Unleash/unleash) - Free open-source feature flag & toggle service. SDKs for all major languages.
