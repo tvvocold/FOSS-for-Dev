@@ -81,6 +81,7 @@ Feel free to send a PR :)
  * [Ralasafe](http://sourceforge.net/projects/ralasafe/) - Access Control Middleware
  * [OpenXPKI](https://github.com/openxpki/openxpki) - an enterprise-grade PKI/Trustcenter software
  * [Selefra](https://github.com/selefra/selefra) - An open-source policy-as-code software that provides analytics for multi-cloud and SaaS.
+ * [NyxSynth PQC x402 Bench](https://github.com/NyxSynth/nyxsynth-pqc-x402-bench) - Zero-dependency Go 1.27 stdlib NIST FIPS 203/204 (ML-KEM-768, ML-DSA-65) and HTTP 402 scoped AI agent mandate verification benchmark harness with TLA+ formal specification.
 
 ## Bug trackers
 
