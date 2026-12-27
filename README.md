@@ -51,6 +51,7 @@ Feel free to send a PR :)
 
 ## Collaboration Tools
 
+ * [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) - Open-source (Apache-2.0) MCP chat rooms and collaboration hub connecting 15+ AI coding agents across terminals and IDEs.
  * [Filestash](http://www.filestash.app) - A Dropbox-like web client where users can bring their own backend (FTP, SFTP, Webdav, S3, Minio, ...).
  * [SparkleShare](https://github.com/hbons/SparkleShare) - An Open Source collaboration and sharing tool
  * [ssh chat](https://github.com/shazow/ssh-chat) - Chat over SSH 
