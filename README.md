@@ -68,6 +68,7 @@ Feel free to send a PR :)
 ## CI / CD
 
  * [Jenkins](https://github.com/jenkinsci/jenkins) - open-source continuous integration server
+ * [SuperCI](https://github.com/supercorp-ai/superci) - Route GitHub Actions and GitLab CI jobs to your own machines or cloud accounts.
  * [Travis CI](https://github.com/travis-ci/travis-ci) - Free continuous integration platform for GitHub projects
  * [cucumber](https://github.com/cucumber/cucumber) - Simple, human collaboration 
  * [drone.io](https://drone.io) - Open Source CI platform
