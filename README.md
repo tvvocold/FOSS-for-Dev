@@ -109,6 +109,7 @@ Feel free to send a PR :)
 * [Okteto](https://www.okteto.com/) - Kubernetes and Docker Compose Platform
 * [Dokku](https://dokku.com/) - Heroku like environment
 * [Keploy](https://www.keploy.io/) - A  developer-centric backend testing tool which makes backend tests with built-in-mocks, faster than unit tests, from user traffic
+* [Mothlight](https://github.com/k1yr5/mothlight) - Single-file, zero-dependency Node.js server inspection UI for live logs, listening ports, processes, resource usage, and read-only SQLite browsing (MIT)
 
 ## Chat and Community
 
